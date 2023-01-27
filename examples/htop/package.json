@@ -1,0 +1,23 @@
+{
+  "name": "node-htop",
+  "version": "1.0.0",
+  "description": "A simple htop like tool for nodejs. It uses console-gui-tools to render the UI.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx tsc && node out/index.js"
+  },
+  "author": "Elia Lazzari",
+  "license": "ISC",
+  "dependencies": {
+    "@types/lodash": "^4.14.191",
+    "console-gui-tools": "file:../../",
+    "lodash": "^4.17.21",
+    "ps-list": "^8.1.1",
+    "typescript": "^4.9.4"
+  },
+  "devDependencies": {
+    "@types/node": "^18.11.17"
+  }
+}
